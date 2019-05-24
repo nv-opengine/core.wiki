@@ -52,3 +52,9 @@ secondVulkanWindow.setRender(secondWindow);
 ```
 
 With all of our above examples, we would have a cool stylistic half-blurry render of a model on one screen and simultaneously a debug view in a second window.
+
+# Bonus: Compute
+
+I also want to natively support compute shader invocation and interaction. The specifics of that interaction are still in planning. In general though, there will be specific types of data buffers (including a generic catch-all) that can be passed into layers. Those layers can output the same data buffer, different type(s) of data buffer, or images. Those images can then be rendered as normal.
+
+One type of compute that I definitely want to support are layers for skeletal animation and inverse kinematics, but as with everything else, I am still figuring out how that API looks.
